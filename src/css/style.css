@@ -1,0 +1,38 @@
+@keyframes rot {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+.rotate{
+    animation: rot 3s infinite;
+}
+.style0{
+    background-color: #FDFCFF;
+}
+.style1{
+    background-color: #FF9B51;
+}
+.style2{
+    background-color: #25343F;
+}
+.style3{
+    background-color: #BFC9D1;
+}
+.style4{
+    background-color: #EAEFEF;
+}
+.color1{
+    background-color: #FF9B51;
+}
+.color2{
+    background-color: #25343F;
+}
+.color3{
+    background-color: #BFC9D1;
+}
+.color4{
+    background-color: #EAEFEF;
+}

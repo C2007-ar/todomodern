@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do Moderne</title>
+    <link rel="stylesheet" href="src/css/output.css">
+    <link rel="stylesheet" href="src/css/style.css">
+    <link rel="stylesheet" href="src/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Gravitas+One&family=Lavishly+Yours&family=Lovers+Quarrel&family=Mea+Culpa&family=Quintessential&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <script src="src/script/script1.js" defer></script>
+</head>
+<body class="text-center style0 text-gray-800">
+    <!--
+    <section class="pointer-events-none">
+        <div class="fixed w-1/5 h-1/5 rounded-full color3 blur-2xl opacity-55"></div>
+        <div class="fixed w-1/3 h-2/10 right-2.5 rounded-full color2 blur-3xl opacity-90"></div>
+        <div class="fixed w-2/3 h-2/10 right-5 top-50 rounded-full color3 blur-3xl opacity-10"></div>
+        <div class="fixed w-1/3 h-2/10 right-2 bottom-40 rounded-full color4 blur-3xl opacity-30"></div>
+        <div class="fixed w-1/3 h-1/10 right-7 bottom-50 rounded-full color3 blur-3xl opacity-10"></div>
+    </section>
+    -->
+    <main  style="font-family: quintessential;" class="justify-center">
+    <section class="inline-flex px-2">
+        <img src="assets/icons/sparklink.svg" class="w-2/7 mt-12 rotate ">
+        <h1 class="text-center text-6xl bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 text-transparent bg-clip-text font-black mt-6 fa-layers fa-fw">Todo Premium</h1>
+        <img src="assets/icons/sparklink.svg" class="w-2/7 mt-12 rotate ">
+    </section>
+    <h2 class="mt-1.5">Gérez vos tâches avec élégance et efficacité</h2>
+    <section class="mt-9 bg-white shadow-lg sm:w-2/3 rounded-lg p-5 w-10/12 mx-auto lg:w-1/4 border-b-3 border-gray-500 border flex color3">
+        <form class="mx-auto text-gray-600 ">
+            <input type="text" name="tacheàacomplir" placeholder="Quelle est votre prochaine étape?" class="border border-gray-400 rounded-sm mr-4"  id="tache">
+        </form>
+        <button type="submit" class="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 px-1 rounded-sm text-white ajout" onclick="recup()">+Ajouter</button>
+    </section>
+    <section class="flex mx-3 mt-9 justify-between md:mx-10 lg:w-2/3 lg:mx-auto">
+        <section class="w-4/6 border border-gray-400 rounded-lg p-2 mr-3 hover:bg-blue-100 hover:duration-300 hover:scale-110 shadow-2xl">
+            <span><span class="bg-blue-500 rounded-full px-1 text-center mr-3 mt-2"><i class="fa-solid fa-list-check"></i></span>Total<br></span>
+            <i class="text-5xl" id="compteur-tâche"></i>
+        </section>
+        <section class="w-4/6 border border-gray-400 rounded-lg p-2 mr-3 hover:bg-green-100 hover:duration-300 hover:scale-110 shadow-2xl">
+            <span class="text-sm"><span class="bg-green-500 rounded-full px-1 text-center mr-3 mt-2"><i class="fa-solid fa-square-check"></i></span>Terminées<br></span>
+            <i class="text-5xl" id="compteur-terminé"></i>
+        </section>
+        <section class="w-4/6 border border-gray-400 rounded-lg p-2 hover:bg-orange-100 hover:duration-300 hover:scale-110 shadow-2xl">
+            <span class="text-sm"><span class="bg-orange-500 rounded-full px-1 text-center mr-3 mt-2"><i class="fa-solid fa-spinner fa-spin"></i></span>En cours<br></span>
+            <i class="text-5xl" id="compteur-encours"></i>
+        </section>
+    </section>
+    <section class="border border-gray-300 mt-8 p-3 w-5/6 mx-auto rounded-lg md:w-1/3 shadow-2xl hover:scale-105 hover:duration-200">
+        <section class="flex">
+            <span class="bg-gradient-to-r from-cyan-300 to-pink-600 p-2 rounded-full ml-2 mr-3"><i class="fa-solid fa-arrow-trend-up"></i></span>
+            <p class="text-lg">Progression globale</p>
+            <p class="bg-gradient-to-r from-cyan-700 to-pink-600 bg-clip-text text-transparent ml-auto text-3xl pour"></p>
+        </section>
+        <section class=" mx-auto w-11/12 bg-gray-300 mt-2 h-3 rounded-lg flex"><section class="bg-gradient-to-r from-cyan-700 to-pink-600 h-3 rounded-lg progre"></section><!--<section class="ml-auto h-3 rounded-r-lg bg-gray-100 w-1/2"></section>--></section>
+    </section>
+    <section class="bg-gray-300 rounded-lg shadow-2xl border border-gray-300 p-3 w-5/6 mx-auto mt-6">
+        <section class="bg-gray-300 w-10/12 mx-auto rounded-lg flex px-4 justify-between text-gray-600">
+            <p>Toutes<i class="ml-1" id="compteur-tâche"></i></p>
+            <p>En cours<i class=" ml-1" id="compteur-encours"></i></p>
+            <p>Terminées<i class=" ml-1" id="compteur-terminé"></i></p>
+        </section>
+        <section class="taches w-10/12 mt-3 border border-gray-400 rounded-lg mx-auto p-3">
+        
+        </section>
+    </section>
+    </main>
+    <footer class="font-light p-4 mt-5">
+        <p>Cliquez sur le crayon pour éditer • Survolez pour voir les actions</p>
+    </footer>
+</body>
+</html>
